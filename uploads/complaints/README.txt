@@ -1,0 +1,1 @@
+Uploaded complaint photos are saved here. Keep this folder writable by PHP and configure the web server to prevent executing scripts in uploads.
